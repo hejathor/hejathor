@@ -40,11 +40,11 @@ Learning the craft of baking, alongside the basics of running a small business.
 
 **MSc Design and Information Technology**
 
-Specialization in product design, innovation, business models, software development, data visualization, and user experience.
+Specialization in product design, startup innovation, business models, software development (JavaScript, React Native), data visualization (Tableau), UX research, prototyping, and design thinking.
 
 **BSc Health Science and Information Technology**
 
-Foundation in programming, databases, statistical analysis, IT project management, systems development, and human-computer interaction.
+Foundation in programming (Python, Java, MATLAB), databases (SQL, relational databases), statistical analysis (R), IT project management, systems development (OOP, UML, Scrum), and human-computer interaction (HCI, usability testing, co-design).
 
 <br>
 
