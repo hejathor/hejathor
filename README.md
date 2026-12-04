@@ -30,21 +30,25 @@ Supported university courses in UX design, experimental design, and programming,
 
 Managed daily store operations, coordinated staff responsibilities, and oversaw inventory during busy shifts.
 
-**Culinary Student and Bakery Intern (2016-2017)**
+**Bakery Apprentice (2016-2017)**
 
-Learning the craft of baking, alongside the basics of running a small business.
+Learning the craft of baking and the basics of running a small business.
 
 <br>
 
 ## 🎓 Education
 
-**MSc Design and Information Technology**
+**MSc Design and Information Technology (2020-2022)**
 
 Specialization in product design, startup innovation, business models, software development (JavaScript, React Native), data visualization (Tableau), UX research, prototyping, and design thinking.
 
-**BSc Health Science and Information Technology**
+**BSc Health Science and Information Technology (2017-2020)**
 
 Foundation in programming (Python, Java, MATLAB), databases (SQL, relational databases), statistical analysis (R), IT project management, systems development (OOP, UML, Scrum), and human-computer interaction (HCI, usability testing, co-design).
+
+**Culinary School (2016-2017)**
+
+Pastry-making, baking techniques, food preparation, kitchen operations, and small business management.
 
 <br>
 
