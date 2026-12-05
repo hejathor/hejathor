@@ -4,11 +4,9 @@
 
 <br>
 
-I'm an interdisciplinary IT professional with 3+ years of experience bridging business needs and technical solutions across software development, operations, and data analysis.
+I'm an interdisciplinary IT professional with 3+ years of experience bridging business and technology across software development, IT operations, and data analysis.
 
-I enjoy working at the intersection of technology and business, translating complex requirements into practical solutions through data, automation, and software development.
-
-My background combines technical skills with an understanding of business processes, UX, and organizational needs.
+I combine technical expertise with business understanding to translate complex requirements into practical solutions through data, software, and process automation.
 
 <br>
 
@@ -16,23 +14,29 @@ My background combines technical skills with an understanding of business proces
 
 **Technical Specialist (2024-2026)**
 
-Contributed to the development and operation of a national IT platform through data analysis, software architecture, system integration, and process automation.
+*Business Intelligence:* Developed SQL-based reporting and Power BI dashboards to provide insights into system usage, data quality, and operational activities.
 
-Coordinated technical initiatives across teams and acted as Product Owner for a RAG-based AI assistant, overseeing requirements, stakeholder involvement, and testing.
+*Solution Architecture:* Maintained architecture and integration documentation, coordinated data flows, and designed a reusable React component library with external developers.
 
-Developed SQL-based reporting and automation solutions using Power BI and Python.
+*AI Product Ownership:* Led requirements gathering, stakeholder coordination, and testing for a RAG-based AI assistant.
+
+*Business Analysis:* Identified automation opportunities, streamlined financial processes using SQL and Python, and evaluated vendor proposals through technical and cost analysis.
 
 **IT Consultant (2022-2023)**
 
-Bridged business requirements and software development through technical specifications, UML diagrams, and data flow documentation.
+*Business Analysis:* Translated business needs into technical requirements through 30+ client workshops, documenting workflows, business architecture, and data flows.
 
-Contributed to Java development while facilitating client workshops, UX design, and cross-team coordination to align business needs with technical implementation.
+*Solution Architecture:* Designed system integrations and documented technical solutions using UML diagrams, specifications, and data flow models.
+
+*Software Development:* Contributed to Java development across software projects, using Git for version control and collaboration.
+
+*UX Design:* Designed user flows and wireframes for an insurance self-service platform and facilitated co-design workshops with clients.
 
 **IT-Administrative Student (2021-2022)**
 
 **Teaching Assistant (2021-2022)**
 
-Courses in UX design, experimental design, and programming (Python, JavaScript, MQTT).
+*Teaching:* Assisted in programming (Python, JavaScript, MQTT), UX design, and experimental design courses.
 
 **Shift Leader (2021-2022)**
 
