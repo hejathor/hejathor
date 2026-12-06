@@ -12,15 +12,11 @@ I combine technical expertise with business understanding to translate complex r
 
 **Technical Specialist (2024-2026)**
 
-Developed AI assistant (RAG-based) as Product Owner, leading requirements, stakeholder coordination, and testing. Created SQL reports and Power BI dashboards. Maintained architecture documentation, coordinated integrations and data flows, and designed reusable React component library.
-
-Identified automation opportunities, streamlined financial processes using SQL and Python, and evaluated vendors through technical and cost analysis.
+Developed AI assistant (RAG-based) as Product Owner, leading requirements, stakeholder coordination, and testing. Created SQL reports and Power BI dashboards. Maintained architecture documentation, coordinated integrations and data flows. Identified automation opportunities, streamlined financial processes using SQL and Python. Evaluated vendor solution proposals through technical and cost analysis.
 
 **IT Consultant (2022-2023)**
 
-Translated business needs into technical requirements through 30+ client workshops. Documented workflows, business architecture, data flows, and system integrations using UML and technical specifications.
-
-Contributed to Java development using Git. Designed user flows and wireframes for insurance self-service platform and facilitated client co-design workshops.
+Translated business needs into technical requirements through 30+ client workshops. Documented workflows, business architecture, data flows, and system integrations using UML and technical specifications. Contributed to Java development using Git. Designed user flows and wireframes for insurance self-service platform and facilitated client co-design workshops.
 
 **IT-Administrative Student (2021-2022)**
 
