@@ -16,11 +16,11 @@ I combine technical expertise with business understanding to translate complex r
 
 Product Owner for the implementation of an AI chat assistant (RAG-based). Led requirements gathering, stakeholder coordination, and testing.
 
+Solution Architect responsible for documenting and communicating system architecture, coordinating integrations and endpoints, and coordinating new implementations across government organizations.
+
 Business intelligence dashboards developed in Power BI using DAX and SQL.
 
 Automated business processes through SQL database integration. Identified automation opportunities, coordinated stakeholders, and developed solutions.
-
-Solution Architect responsible for documenting and communicating system architecture, coordinating integrations and endpoints, and coordinating new implementations across government organizations.
 
 **IT Consultant** (2022–2023)
 
