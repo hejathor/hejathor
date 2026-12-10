@@ -14,11 +14,21 @@ I combine technical expertise with business understanding to translate complex r
 
 **Technical Specialist** (2024–2026)
 
-Developed AI assistant (RAG-based) as Product Owner, leading requirements, stakeholder coordination, and testing. Created SQL reports and Power BI dashboards. Maintained architecture documentation, coordinated integrations and data flows. Identified automation opportunities, streamlined financial processes using SQL and Python. Evaluated vendor solution proposals through technical and cost analysis.
+Product Owner for the implementation of an AI chat assistant (RAG-based). Led requirements gathering, stakeholder coordination, and testing.
+
+Business intelligence dashboards developed in Power BI using DAX and SQL.
+
+Automated business processes through SQL database integration. Identified automation opportunities, coordinated stakeholders, and developed solutions.
+
+Solution Architect responsible for documenting and communicating system architecture, coordinating integrations and endpoints, and coordinating new implementations across government organizations.
 
 **IT Consultant** (2022–2023)
 
-Translated business needs into technical requirements through 30+ client workshops. Documented workflows, business architecture, data flows, and system integrations using UML and technical specifications. Contributed to Java development using Git. Designed user flows and wireframes for insurance self-service platform and facilitated client co-design workshops.
+Business Analyst responsible for requirements gathering, documentation, and translating business needs into technical specifications. Documented business processes, workflows, business architecture, data flows, and system integrations using UML and technical specifications. Worked across projects of varying scope, from new implementations to major iterations of established systems, and participated in 30+ client workshops.
+
+Java Developer contributing to new source code for financial infrastructure. Collaborated with developers across countries using Azure DevOps and Git.
+
+UX Designer for a new self-service platform. Created user flows and wireframes and facilitated client co-design workshops.
 
 **IT-Administrative Student** (2021–2022)
 
